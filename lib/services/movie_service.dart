@@ -62,7 +62,7 @@ class MovieService {
         overview:
             'In a near future, a lonely writer develops an unlikely relationship with an operating system designed to meet his every need.',
         posterPath: '/6Zv8dJjJ2vUx6Df0qQ8Y6v9Y6Zv.jpg',
-        backdropPath: null,
+        backdropPath: '/7a6Y7w4qVdL7Yb8u2X7Y6Zv9Y6Zv.jpg',
         voteAverage: 8.0,
         voteCount: 15000,
         releaseDate: '2013-12-18',
@@ -271,7 +271,7 @@ class MovieService {
       overview:
           'In a near future, a lonely writer develops an unlikely relationship with an operating system designed to meet his every need.',
       posterPath: '/6Zv8dJjJ2vUx6Df0qQ8Y6v9Y6Zv.jpg',
-      backdropPath: null,
+      backdropPath: '/7a6Y7w4qVdL7Yb8u2X7Y6Zv9Y6Zv.jpg',
       voteAverage: 8.0,
       voteCount: 15000,
       releaseDate: '2013-12-18',

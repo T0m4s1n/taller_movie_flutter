@@ -51,8 +51,12 @@ class Movie {
       : '';
 
   String get backdropUrl {
-    // Use Picsum Photos with movie ID as seed for consistent images per movie
-    // Each movie will get the same image based on its ID
+    if (backdropPath != null && backdropPath!.isNotEmpty) {
+      // Use TMDB URL format
+      return 'https://image.tmdb.org/t/p/w780$backdropPath';
+    }
+    // Fallback to Picsum Photos with movie ID as seed for consistent images
+    // This provides reliable placeholder images that work
     return 'https://picsum.photos/seed/$id/780/400';
   }
 
